@@ -1,0 +1,74 @@
+[
+  {
+    "category": "Skincare",
+    "concern": "Dry Skin",
+    "name": "Ulta Beauty Box: So Posh Edition",
+    "desc": "Versatility and customization, choice in looks, complete set for makeup application.",
+    "img": "https://m.media-amazon.com/images/I/61xNJAj12gL._SL1093_.jpg",
+    "link": "https://amzn.to/48Ho0C8"
+  },
+  {
+    "category": "Skincare",
+    "concern": "Anti-Aging",
+    "name": "2025 Ulta Beauty x Mini Brands Advent Calendar ",
+    "desc": "Unbox 24 highly detailed mini replicas of your favorite beauty brands from Ulta.",
+    "img": "https://m.media-amazon.com/images/I/610ZedzIpVL._AC_SL1080_.jpg",
+    "link": "https://amzn.to/47dAlgl"
+  },
+  {
+    "category": "Skincare",
+    "concern": "Anti-Aging",
+    "name": "TATCHA The Dewy Skin Cream",
+    "desc": "Rich Face Cream to Hydrate, Plump and Protect Dry and Combo Skin, 50 ml ",
+    "img": "https://m.media-amazon.com/images/I/611+RgSD9zL._SL1290_.jpg",
+    "link": "https://amzn.to/4nlgBfb"
+   },
+   {
+    "category": "Skincare",
+    "concern": "Anti-Aging",
+    "name": "TATCHA Gold Camellia Beauty Oil",
+    "desc": "Moisturizing Face, Body, and Hair Oil Infused with 23-karat Gold flakes.",
+    "img": "https://m.media-amazon.com/images/I/61UDU6wZDcL._SL1500_.jpg",
+    "link": "https://amzn.to/3WO2cxh"
+  },
+  {
+    "category": "Skincare",
+    "concern": "Anti-Aging",
+    "name": "Sephora Disney Ariel CollectionEyeshadow Palette",
+    "desc": "Brightening Powder.",
+    "img": "https://m.media-amazon.com/images/I/41uXgOYYLPL.jpg",
+    "link": "https://amzn.to/3LmeXN6"
+  },
+  {
+    "category": "Skincare",
+    "concern": "Anti-Aging",
+    "name": "SEPHORA Favorites 25 Days of Beauty",
+    "desc": "A set that includes 27 mini- and full-size products for a holiday unboxing experience. ",
+    "img": "https://m.media-amazon.com/images/I/514vhAndV2L._AC_.jpg",
+    "link": "https://amzn.to/43ygIwW"
+  },   
+  {
+    "category": "Skincare",
+    "concern": "Dry skin",
+    "name": "SEPHORA 10 Hour Wear Perfection Foundation",
+    "desc": "Oil-Free Formula: This foundation is oil-free for a matte, long-lasting finish.  ",
+    "img": "https://m.media-amazon.com/images/I/71DQSiExMAL._SL1500_.jpg",
+    "link": "https://amzn.to/4o2Opit"
+  }, 
+  {
+    "category": "Skincare",
+    "concern": "Dry Skin",
+    "name": "Honest Beauty Hydrogel Cream with Hyaluronic Acid",
+    "desc": "LIGHTWEIGHT HYDRATION: Hydration doesn’t have to be heavy.",
+    "img": "https://m.media-amazon.com/images/I/81sbQQdsGPL._SL1500_.jpg",
+    "link": "https://amzn.to/48Hra8Y"
+  },   
+  {
+    "category": "Skincare",
+    "concern": "Anti-Aging",
+    "name": "Honest Beauty Fragrance Free Ageless Firming Duo",
+    "desc": "FIRM, EVEN, SMOOTH: See firmer-looking skin in just 2 weeks with this vegan, fragrance-free, anti-aging Ageless Serum.",
+    "img": "https://m.media-amazon.com/images/I/71NATudiaeL._SL1500_.jpg",
+    "link": "https://amzn.to/4oy94Lk"
+  }     
+]
